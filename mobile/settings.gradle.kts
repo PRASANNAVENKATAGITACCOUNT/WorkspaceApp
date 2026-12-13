@@ -24,6 +24,9 @@ dependencyResolutionManagement {
 
 rootProject.name = "mobile"
 include(":app")
+include(":core")
 include(":features:more")
 include(":auth:auth-ui")
 include(":features:chat")
+include(":core")
+include(":features:ai")
